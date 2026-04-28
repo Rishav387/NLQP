@@ -44,13 +44,21 @@ src/
 
 
 Frontend (React + Vite)
+
 ↓
+
 Backend (Node.js + Express)
+
 ↓
+
 Compiler (nlqp.exe via Wine)
+
 ↓
+
 SQLite Database (nlqp.db)
+
 ↓
+
 Results displayed in UI
 
 
